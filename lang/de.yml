@@ -1,0 +1,21 @@
+de:
+  PlasticStudio\SEO\Forms\MetaPreviewField:
+    SERP_PREVIEW: 'Vorschau im Suchergebnis'
+  PlasticStudio\SEO\Model\Extension\SeoPageExtension:
+    LAST_EDITED: 'Zuletzt bearbeitet: %s'
+    META_DESCRIPTION: 'Meta-Beschreibung'
+    META_DESCRIPTION_DESCRIPTION: 'Kurze Zusammenfassung des Seiteninhalts. Maximal 160 Zeichen.'
+    META_DESCRIPTION_EMPTY_WARNING: 'Die Meta-Beschreibung sollte nicht leer sein.'
+    META_TITLE: 'Meta-Titel'
+    META_TITLE_DESCRIPTION: 'Eindeutigen Titel mit dem wichtigsten Suchbegriff der Seite eingeben. Maximal 60 Zeichen.'
+    META_TITLE_EMPTY_WARNING: 'Der Meta-Titel ist leer. Ohne Eingabe wird der Seitentitel (%s) verwendet.'
+    SEO_NOTICE: 'Bitte fülle die SEO-Felder in den SEO-Einstellungen aus.'
+    SEO_SETTINGS: 'SEO-Einstellungen'
+    USING_PAGE_SUMMARY: 'Zusammenfassung der Seite wird verwendet'
+    USING_PAGE_TITLE: 'Seitentitel wird verwendet'
+  PlasticStudio\SEO\Model\Extension\SeoSiteConfigExtension:
+    USETITLEASMETATITLE: 'Seitentitel als Meta-Titel verwenden, wenn kein Meta-Titel erfasst ist?'
+  PlasticStudio\SEO\Pages\HTMLSitemap:
+    CLASS_DESCRIPTION: 'Automatisch erzeugte Übersicht aller Seiten (HTML-Sitemap)'
+    PLURALNAME: 'HTML-Sitemaps'
+    SINGULARNAME: 'HTML-Sitemap'
