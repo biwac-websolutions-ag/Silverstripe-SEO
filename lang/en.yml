@@ -1,0 +1,21 @@
+en:
+  PlasticStudio\SEO\Forms\MetaPreviewField:
+    SERP_PREVIEW: 'Search Engine Result Preview'
+  PlasticStudio\SEO\Model\Extension\SeoPageExtension:
+    LAST_EDITED: 'Last edited: %s'
+    META_DESCRIPTION: 'Meta description'
+    META_DESCRIPTION_DESCRIPTION: 'Enter a concise summary of the page content. Max 160 characters.'
+    META_DESCRIPTION_EMPTY_WARNING: 'The meta description should not be left empty.'
+    META_TITLE: 'Meta title'
+    META_TITLE_DESCRIPTION: 'Enter a unique and include the target keyword for page ranking. Max 60 characters.'
+    META_TITLE_EMPTY_WARNING: 'The meta title is empty. The page title (%s) will be used if not set.'
+    SEO_NOTICE: 'Attention required: Please complete the SEO fields below.'
+    SEO_SETTINGS: 'SEO Settings'
+    USING_PAGE_SUMMARY: 'Using page summary'
+    USING_PAGE_TITLE: 'Using page title'
+  PlasticStudio\SEO\Model\Extension\SeoSiteConfigExtension:
+    USETITLEASMETATITLE: 'Default Meta title to page title when Meta title empty?'
+  PlasticStudio\SEO\Pages\HTMLSitemap:
+    CLASS_DESCRIPTION: 'Adds an html sitemap generated from the site tree'
+    PLURALNAME: 'HTML Sitemaps'
+    SINGULARNAME: 'HTML Sitemap'

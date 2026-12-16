@@ -10,8 +10,10 @@ use PlasticStudio\SEO\Generators\SitemapGenerator;
 class HTMLSitemap extends Page {
 
 	private static $allowed_children = 'none';
-	private static $description = 'Adds an html sitemap generated from the site tree';
-	private static $icon_class = 'font-icon-sitemap';
+	private static $singular_name = 'HTML Sitemap';
+	private static $plural_name = 'HTML Sitemaps';
+	private static $class_description = 'Adds an html sitemap generated from the site tree';
+	private static $cms_icon_class = 'font-icon-sitemap';
 	private static $table_name = 'HTMLSitemap';
 	
 	private static $db = [];

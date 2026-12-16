@@ -1,5 +1,5 @@
 <div class="form-group field">
-    <label class="form__field-label">Search Engine Result Preview</label>
+    <label class="form__field-label"><%t PlasticStudio\SEO\Forms\MetaPreviewField.SERP_PREVIEW 'Search Engine Result Preview' %></label>
     <div class="form__field-holder">
         <div class="seo-serp-preview">
             <div class="seo-serp-url">
